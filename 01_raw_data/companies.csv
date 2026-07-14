@@ -1,0 +1,161 @@
+Company_ID,Company_Name,Industry,Company_Size,Annual_Revenue_Bracket,Region,Card_Product_Tier,Onboarding_Date,Base_Monthly_Spend,Engagement_Trend
+C0001,TechnologyCorp_1,Technology,Enterprise,$100M-$500M,East,Business Gold,2022-06-10,78995.23,stable
+C0002,HealthcareCorp_2,Healthcare,Mid-Market,$50M-$100M,East,Business Gold,2021-02-19,57234.87,growing
+C0003,TechnologyCorp_3,Technology,Small Business,<$5M,West,Business Green,2022-06-23,3276.75,stable
+C0004,ConsultingCorp_4,Consulting,Small Business,<$5M,West,Business Green,2021-11-19,12422.11,growing
+C0005,TechnologyCorp_5,Technology,Mid-Market,$10M-$50M,East,Business Green,2022-06-20,17927.32,declining
+C0006,TechnologyCorp_6,Technology,Mid-Market,$10M-$50M,South,Business Green,2021-01-15,25846.15,stable
+C0007,TechnologyCorp_7,Technology,Mid-Market,$10M-$50M,East,Business Gold,2021-12-11,48991.26,stable
+C0008,ConstructionCorp_8,Construction,Mid-Market,$10M-$50M,Central,Business Green,2023-01-13,32781.76,declining
+C0009,ConstructionCorp_9,Construction,Small Business,$5M-$10M,North,Business Green,2023-04-27,11967.84,stable
+C0010,ConsultingCorp_10,Consulting,Enterprise,$500M+,West,Business Gold,2021-05-05,74164.62,declining
+C0011,ManufacturingCorp_11,Manufacturing,Small Business,$5M-$10M,East,Business Green,2021-06-25,12482.11,stable
+C0012,ConsultingCorp_12,Consulting,Small Business,$5M-$10M,North,Business Green,2023-03-18,8393.41,growing
+C0013,ConstructionCorp_13,Construction,Small Business,<$5M,East,Business Green,2022-06-05,9734.92,stable
+C0014,ConstructionCorp_14,Construction,Enterprise,$100M-$500M,Central,Business Platinum,2021-07-27,67682.38,stable
+C0015,ConsultingCorp_15,Consulting,Small Business,$5M-$10M,Central,Business Green,2021-06-27,8704.44,stable
+C0016,TechnologyCorp_16,Technology,Enterprise,$100M-$500M,Central,Corporate Purchasing Card,2022-10-28,74626.18,growing
+C0017,ConstructionCorp_17,Construction,Enterprise,$100M-$500M,South,Business Gold,2021-09-18,146741.57,growing
+C0018,TechnologyCorp_18,Technology,Enterprise,$100M-$500M,East,Business Platinum,2021-04-18,232297.4,growing
+C0019,RetailCorp_19,Retail,Small Business,<$5M,West,Business Green,2021-11-07,4975.87,stable
+C0020,ConstructionCorp_20,Construction,Small Business,<$5M,East,Business Green,2021-08-26,5019.49,growing
+C0021,ManufacturingCorp_21,Manufacturing,Small Business,<$5M,North,Business Green,2021-08-12,11355.65,stable
+C0022,HealthcareCorp_22,Healthcare,Small Business,$5M-$10M,North,Business Green,2021-08-24,7932.44,growing
+C0023,ManufacturingCorp_23,Manufacturing,Mid-Market,$50M-$100M,South,Business Green,2022-03-08,25892.49,stable
+C0024,RetailCorp_24,Retail,Small Business,<$5M,North,Business Green,2022-10-04,10587.67,stable
+C0025,RetailCorp_25,Retail,Enterprise,$100M-$500M,North,Business Gold,2021-10-10,67747.28,stable
+C0026,RetailCorp_26,Retail,Small Business,<$5M,South,Business Green,2022-03-28,10742.07,growing
+C0027,ManufacturingCorp_27,Manufacturing,Small Business,$5M-$10M,South,Business Green,2023-01-09,11822.59,growing
+C0028,ConstructionCorp_28,Construction,Mid-Market,$10M-$50M,West,Business Gold,2022-12-21,38834.28,growing
+C0029,ConstructionCorp_29,Construction,Enterprise,$100M-$500M,Central,Corporate Purchasing Card,2021-06-16,193067.99,declining
+C0030,TechnologyCorp_30,Technology,Enterprise,$500M+,North,Corporate Purchasing Card,2023-04-05,187107.77,stable
+C0031,ConstructionCorp_31,Construction,Enterprise,$100M-$500M,North,Business Gold,2021-09-08,152266.61,stable
+C0032,HealthcareCorp_32,Healthcare,Small Business,<$5M,North,Business Green,2021-01-16,5145.87,stable
+C0033,RetailCorp_33,Retail,Mid-Market,$10M-$50M,North,Business Gold,2021-03-24,26934.11,growing
+C0034,ConstructionCorp_34,Construction,Enterprise,$100M-$500M,East,Business Platinum,2023-03-10,126514.9,stable
+C0035,ManufacturingCorp_35,Manufacturing,Small Business,<$5M,Central,Business Green,2022-03-16,12222.65,growing
+C0036,TechnologyCorp_36,Technology,Enterprise,$100M-$500M,Central,Business Platinum,2023-03-17,62936.76,declining
+C0037,ManufacturingCorp_37,Manufacturing,Mid-Market,$10M-$50M,East,Business Gold,2023-01-22,32329.4,declining
+C0038,RetailCorp_38,Retail,Small Business,$5M-$10M,North,Business Green,2021-12-14,14160.2,growing
+C0039,ConsultingCorp_39,Consulting,Mid-Market,$50M-$100M,South,Business Green,2022-04-02,48334.59,stable
+C0040,RetailCorp_40,Retail,Mid-Market,$50M-$100M,Central,Business Gold,2022-12-15,54018.25,declining
+C0041,ConsultingCorp_41,Consulting,Small Business,$5M-$10M,West,Business Green,2022-12-05,11423.6,declining
+C0042,TechnologyCorp_42,Technology,Enterprise,$500M+,West,Business Platinum,2021-03-24,66829.03,stable
+C0043,ConstructionCorp_43,Construction,Small Business,<$5M,South,Business Green,2023-01-29,3466.02,stable
+C0044,RetailCorp_44,Retail,Small Business,<$5M,North,Business Green,2022-12-31,14583.02,stable
+C0045,ConstructionCorp_45,Construction,Small Business,$5M-$10M,West,Business Green,2021-12-29,4660.24,growing
+C0046,ConsultingCorp_46,Consulting,Mid-Market,$10M-$50M,East,Business Green,2021-12-18,48481.92,growing
+C0047,ConsultingCorp_47,Consulting,Enterprise,$500M+,North,Business Gold,2021-02-21,144046.92,growing
+C0048,ConstructionCorp_48,Construction,Mid-Market,$10M-$50M,Central,Business Green,2022-07-17,44570.01,stable
+C0049,HealthcareCorp_49,Healthcare,Small Business,<$5M,West,Business Green,2022-05-14,4441.98,stable
+C0050,TechnologyCorp_50,Technology,Small Business,$5M-$10M,North,Business Green,2021-10-02,5103.96,growing
+C0051,ConsultingCorp_51,Consulting,Mid-Market,$50M-$100M,West,Business Green,2022-02-14,17162.65,declining
+C0052,TechnologyCorp_52,Technology,Small Business,<$5M,South,Business Green,2022-07-06,13277.88,stable
+C0053,TechnologyCorp_53,Technology,Mid-Market,$50M-$100M,South,Business Green,2023-02-04,51042.72,stable
+C0054,RetailCorp_54,Retail,Mid-Market,$50M-$100M,North,Business Green,2022-04-26,32374.62,declining
+C0055,ConsultingCorp_55,Consulting,Small Business,<$5M,Central,Business Green,2021-03-03,3218.66,growing
+C0056,RetailCorp_56,Retail,Small Business,$5M-$10M,South,Business Green,2021-10-09,3279.26,declining
+C0057,ManufacturingCorp_57,Manufacturing,Mid-Market,$50M-$100M,South,Business Green,2021-11-03,16763.38,stable
+C0058,HealthcareCorp_58,Healthcare,Small Business,<$5M,South,Business Green,2022-01-09,9911.09,stable
+C0059,TechnologyCorp_59,Technology,Small Business,$5M-$10M,Central,Business Green,2021-07-30,11878.91,growing
+C0060,ConstructionCorp_60,Construction,Enterprise,$500M+,West,Business Gold,2021-10-09,133948.32,growing
+C0061,ManufacturingCorp_61,Manufacturing,Enterprise,$500M+,North,Corporate Purchasing Card,2023-04-23,151678.98,stable
+C0062,HealthcareCorp_62,Healthcare,Small Business,$5M-$10M,West,Business Green,2021-10-17,12028.49,declining
+C0063,ManufacturingCorp_63,Manufacturing,Small Business,<$5M,Central,Business Green,2022-03-12,9594.35,stable
+C0064,HealthcareCorp_64,Healthcare,Small Business,$5M-$10M,South,Business Green,2023-05-04,13043.57,declining
+C0065,ConstructionCorp_65,Construction,Small Business,<$5M,Central,Business Green,2021-07-16,13702.76,growing
+C0066,HealthcareCorp_66,Healthcare,Small Business,$5M-$10M,East,Business Green,2022-05-28,13564.32,growing
+C0067,ManufacturingCorp_67,Manufacturing,Mid-Market,$10M-$50M,West,Business Gold,2022-09-16,32009.44,stable
+C0068,ConsultingCorp_68,Consulting,Enterprise,$100M-$500M,East,Business Gold,2021-01-11,70697.62,growing
+C0069,HealthcareCorp_69,Healthcare,Enterprise,$500M+,North,Corporate Purchasing Card,2022-05-29,131225.41,growing
+C0070,ManufacturingCorp_70,Manufacturing,Small Business,$5M-$10M,South,Business Green,2021-01-11,3517.92,declining
+C0071,ConstructionCorp_71,Construction,Enterprise,$500M+,West,Business Gold,2021-08-11,74332.56,growing
+C0072,ManufacturingCorp_72,Manufacturing,Mid-Market,$10M-$50M,North,Business Green,2022-09-06,48169.53,declining
+C0073,ConsultingCorp_73,Consulting,Enterprise,$100M-$500M,West,Business Gold,2021-09-02,148102.7,stable
+C0074,ConsultingCorp_74,Consulting,Small Business,$5M-$10M,Central,Business Green,2023-05-09,11377.94,stable
+C0075,ManufacturingCorp_75,Manufacturing,Small Business,<$5M,Central,Business Green,2022-08-27,13931.13,declining
+C0076,ConsultingCorp_76,Consulting,Small Business,<$5M,Central,Business Green,2022-06-25,14192.74,declining
+C0077,HealthcareCorp_77,Healthcare,Small Business,<$5M,North,Business Green,2022-11-17,14823.43,stable
+C0078,ConsultingCorp_78,Consulting,Small Business,$5M-$10M,East,Business Green,2023-01-12,8624.32,stable
+C0079,ManufacturingCorp_79,Manufacturing,Small Business,$5M-$10M,West,Business Green,2022-12-18,14959.64,stable
+C0080,HealthcareCorp_80,Healthcare,Mid-Market,$10M-$50M,South,Business Gold,2021-11-29,24227.04,growing
+C0081,HealthcareCorp_81,Healthcare,Mid-Market,$10M-$50M,North,Business Green,2022-10-29,27090.26,growing
+C0082,ConsultingCorp_82,Consulting,Mid-Market,$50M-$100M,East,Business Green,2021-09-29,58558.82,growing
+C0083,RetailCorp_83,Retail,Small Business,$5M-$10M,Central,Business Green,2022-07-01,5555.57,growing
+C0084,TechnologyCorp_84,Technology,Enterprise,$500M+,South,Business Platinum,2022-07-15,77290.4,stable
+C0085,ManufacturingCorp_85,Manufacturing,Mid-Market,$50M-$100M,West,Business Gold,2022-07-03,57728.43,growing
+C0086,ManufacturingCorp_86,Manufacturing,Mid-Market,$50M-$100M,West,Business Gold,2022-02-09,37167.81,stable
+C0087,RetailCorp_87,Retail,Mid-Market,$10M-$50M,East,Business Green,2022-04-19,41314.47,stable
+C0088,TechnologyCorp_88,Technology,Small Business,<$5M,North,Business Green,2023-03-02,11010.69,growing
+C0089,ConsultingCorp_89,Consulting,Small Business,<$5M,Central,Business Green,2021-05-29,5124.13,growing
+C0090,ManufacturingCorp_90,Manufacturing,Mid-Market,$10M-$50M,West,Business Gold,2023-02-27,29854.48,stable
+C0091,ConsultingCorp_91,Consulting,Mid-Market,$50M-$100M,North,Business Gold,2021-03-14,56439.26,growing
+C0092,ConsultingCorp_92,Consulting,Enterprise,$100M-$500M,North,Corporate Purchasing Card,2021-06-12,130389.7,stable
+C0093,ConsultingCorp_93,Consulting,Mid-Market,$10M-$50M,South,Business Green,2021-02-24,20990.26,stable
+C0094,ConstructionCorp_94,Construction,Mid-Market,$10M-$50M,West,Business Green,2023-02-04,32872.37,growing
+C0095,HealthcareCorp_95,Healthcare,Small Business,<$5M,North,Business Green,2023-01-11,9424.03,growing
+C0096,HealthcareCorp_96,Healthcare,Mid-Market,$10M-$50M,West,Business Gold,2022-11-27,18911.41,stable
+C0097,ConsultingCorp_97,Consulting,Mid-Market,$10M-$50M,North,Business Gold,2021-04-23,31338.7,stable
+C0098,ConsultingCorp_98,Consulting,Small Business,$5M-$10M,East,Business Green,2023-05-20,5846.72,growing
+C0099,ConstructionCorp_99,Construction,Small Business,<$5M,West,Business Green,2023-01-20,12670.38,growing
+C0100,ManufacturingCorp_100,Manufacturing,Small Business,$5M-$10M,East,Business Green,2021-01-17,14967.07,declining
+C0101,TechnologyCorp_101,Technology,Enterprise,$100M-$500M,West,Corporate Purchasing Card,2022-12-21,92468.64,stable
+C0102,ManufacturingCorp_102,Manufacturing,Mid-Market,$50M-$100M,East,Business Gold,2022-02-24,24228.49,declining
+C0103,TechnologyCorp_103,Technology,Small Business,<$5M,North,Business Green,2022-10-11,11486.76,declining
+C0104,ConstructionCorp_104,Construction,Mid-Market,$10M-$50M,East,Business Green,2022-02-28,17332.06,stable
+C0105,ConsultingCorp_105,Consulting,Mid-Market,$50M-$100M,South,Business Gold,2021-06-27,18954.07,growing
+C0106,ManufacturingCorp_106,Manufacturing,Mid-Market,$10M-$50M,East,Business Green,2022-02-20,30699.07,declining
+C0107,ConstructionCorp_107,Construction,Mid-Market,$50M-$100M,South,Business Gold,2023-04-02,24225.08,stable
+C0108,ManufacturingCorp_108,Manufacturing,Mid-Market,$50M-$100M,West,Business Gold,2022-11-20,48772.59,declining
+C0109,RetailCorp_109,Retail,Small Business,$5M-$10M,Central,Business Green,2021-07-27,13894.39,stable
+C0110,ConsultingCorp_110,Consulting,Small Business,<$5M,East,Business Green,2022-07-04,8264.94,stable
+C0111,ManufacturingCorp_111,Manufacturing,Enterprise,$100M-$500M,South,Business Platinum,2021-02-28,163141.37,stable
+C0112,RetailCorp_112,Retail,Mid-Market,$50M-$100M,South,Business Gold,2021-05-27,37294.06,stable
+C0113,RetailCorp_113,Retail,Mid-Market,$50M-$100M,North,Business Green,2022-09-15,21440.76,growing
+C0114,ConsultingCorp_114,Consulting,Mid-Market,$50M-$100M,East,Business Gold,2021-10-29,19978.43,declining
+C0115,TechnologyCorp_115,Technology,Small Business,<$5M,Central,Business Green,2022-04-21,7907.46,declining
+C0116,RetailCorp_116,Retail,Mid-Market,$10M-$50M,East,Business Gold,2022-04-24,30556.32,growing
+C0117,ConsultingCorp_117,Consulting,Small Business,<$5M,South,Business Green,2023-04-15,10034.76,stable
+C0118,ManufacturingCorp_118,Manufacturing,Small Business,<$5M,West,Business Green,2022-06-07,14025.01,declining
+C0119,HealthcareCorp_119,Healthcare,Mid-Market,$50M-$100M,South,Business Green,2022-05-23,34085.88,stable
+C0120,ManufacturingCorp_120,Manufacturing,Enterprise,$100M-$500M,North,Business Platinum,2021-07-27,95400.97,declining
+C0121,ManufacturingCorp_121,Manufacturing,Enterprise,$100M-$500M,East,Corporate Purchasing Card,2021-12-18,123687.48,declining
+C0122,HealthcareCorp_122,Healthcare,Mid-Market,$50M-$100M,East,Business Green,2022-01-01,56533.21,stable
+C0123,RetailCorp_123,Retail,Mid-Market,$10M-$50M,North,Business Gold,2021-07-17,21338.57,growing
+C0124,TechnologyCorp_124,Technology,Small Business,<$5M,North,Business Green,2021-11-16,10587.17,growing
+C0125,HealthcareCorp_125,Healthcare,Mid-Market,$10M-$50M,North,Business Gold,2022-02-09,53728.44,stable
+C0126,ManufacturingCorp_126,Manufacturing,Small Business,<$5M,Central,Business Green,2021-12-17,12597.38,stable
+C0127,ConstructionCorp_127,Construction,Small Business,$5M-$10M,Central,Business Green,2021-11-29,10049.44,growing
+C0128,RetailCorp_128,Retail,Mid-Market,$10M-$50M,South,Business Gold,2022-01-24,40183.81,growing
+C0129,ManufacturingCorp_129,Manufacturing,Small Business,<$5M,East,Business Green,2021-11-25,10727.99,stable
+C0130,TechnologyCorp_130,Technology,Enterprise,$100M-$500M,Central,Business Gold,2022-05-02,97261.49,stable
+C0131,ConstructionCorp_131,Construction,Small Business,$5M-$10M,Central,Business Green,2021-06-07,5858.19,growing
+C0132,ConstructionCorp_132,Construction,Mid-Market,$50M-$100M,East,Business Gold,2021-12-16,24224.29,growing
+C0133,ConsultingCorp_133,Consulting,Small Business,<$5M,North,Business Green,2021-07-03,5177.23,stable
+C0134,TechnologyCorp_134,Technology,Mid-Market,$10M-$50M,North,Business Green,2022-07-05,52129.83,stable
+C0135,TechnologyCorp_135,Technology,Enterprise,$100M-$500M,Central,Business Platinum,2022-11-13,223602.92,growing
+C0136,ConsultingCorp_136,Consulting,Mid-Market,$50M-$100M,North,Business Gold,2022-05-14,36197.95,growing
+C0137,ConsultingCorp_137,Consulting,Small Business,$5M-$10M,North,Business Green,2022-04-23,6094.65,growing
+C0138,RetailCorp_138,Retail,Small Business,<$5M,South,Business Green,2022-04-09,6267.69,growing
+C0139,ConsultingCorp_139,Consulting,Mid-Market,$10M-$50M,South,Business Gold,2022-03-15,33236.16,stable
+C0140,TechnologyCorp_140,Technology,Small Business,<$5M,South,Business Green,2021-05-04,6197.98,stable
+C0141,ConsultingCorp_141,Consulting,Mid-Market,$50M-$100M,North,Business Green,2021-06-04,33844.67,stable
+C0142,ConsultingCorp_142,Consulting,Small Business,$5M-$10M,South,Business Green,2021-05-27,3993.58,stable
+C0143,ConsultingCorp_143,Consulting,Small Business,<$5M,East,Business Green,2021-09-12,11628.55,growing
+C0144,RetailCorp_144,Retail,Enterprise,$100M-$500M,Central,Business Gold,2021-08-26,90782.64,declining
+C0145,ManufacturingCorp_145,Manufacturing,Mid-Market,$50M-$100M,Central,Business Green,2021-10-22,19796.92,growing
+C0146,ManufacturingCorp_146,Manufacturing,Small Business,<$5M,Central,Business Green,2022-08-30,5956.82,declining
+C0147,HealthcareCorp_147,Healthcare,Small Business,<$5M,East,Business Green,2021-08-28,7331.69,growing
+C0148,RetailCorp_148,Retail,Enterprise,$100M-$500M,North,Business Platinum,2022-09-01,76473.99,declining
+C0149,RetailCorp_149,Retail,Mid-Market,$50M-$100M,Central,Business Green,2022-08-04,53213.8,growing
+C0150,ManufacturingCorp_150,Manufacturing,Mid-Market,$50M-$100M,East,Business Gold,2021-02-15,16987.44,stable
+C0151,ManufacturingCorp_151,Manufacturing,Small Business,<$5M,Central,Business Green,2022-02-21,4446.27,stable
+C0152,RetailCorp_152,Retail,Enterprise,$100M-$500M,South,Corporate Purchasing Card,2023-04-12,223788.1,declining
+C0153,ConsultingCorp_153,Consulting,Mid-Market,$10M-$50M,North,Business Gold,2022-06-10,20425.51,growing
+C0154,HealthcareCorp_154,Healthcare,Mid-Market,$10M-$50M,South,Business Green,2021-12-23,51178.96,stable
+C0155,ConstructionCorp_155,Construction,Small Business,<$5M,South,Business Green,2022-04-04,13519.98,stable
+C0156,RetailCorp_156,Retail,Enterprise,$100M-$500M,East,Corporate Purchasing Card,2021-06-13,237192.08,growing
+C0157,ConstructionCorp_157,Construction,Small Business,<$5M,North,Business Green,2021-12-21,10530.07,declining
+C0158,ManufacturingCorp_158,Manufacturing,Mid-Market,$50M-$100M,North,Business Green,2022-01-07,25744.97,growing
+C0159,ConstructionCorp_159,Construction,Small Business,<$5M,South,Business Green,2021-09-19,3505.12,growing
+C0160,ConstructionCorp_160,Construction,Small Business,<$5M,North,Business Green,2021-12-12,14476.99,declining
