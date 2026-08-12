@@ -1,25 +1,4 @@
-"""
-generate_commercial_spend_data.py
-----------------------------------
-Generates a realistic SIMULATED commercial card spend dataset, deliberately
-modeled on American Express Global Commercial Services' actual product
-categories: "travel and meetings to everyday office supplies and raw
-materials" (per their public JD/business description).
 
-WHY SIMULATED: No public dataset combines company-level commercial card
-spend across exactly these categories -- this data doesn't exist publicly
-because it's proprietary issuer data. This script builds a structurally
-realistic two-table relational dataset (companies + transactions) with
-deliberately embedded business patterns (industry-driven category skew,
-growth/decline trends, size-correlated spend) so that SQL analysis on top
-of it surfaces genuine, defensible segmentation findings rather than noise.
-
-Output:
-    01_raw_data/companies.csv
-    01_raw_data/transactions.csv
-
-Reproducible via a fixed random seed.
-"""
 
 import numpy as np
 import pandas as pd

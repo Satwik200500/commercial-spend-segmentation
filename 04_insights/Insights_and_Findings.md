@@ -1,7 +1,7 @@
 # Insights & Findings — Commercial Spend Segmentation Analytics
 
 ## About the Dataset
-This is a **simulated commercial card spend dataset**, deliberately designed to mirror American Express Global Commercial Services' stated product categories (travel and meetings, office supplies, and raw materials). No public dataset combines company-level commercial card spend across exactly these categories — that data is proprietary to issuers — so this was built as a structurally realistic two-table relational dataset (`companies` + `transactions`) with embedded, intentional business patterns rather than random noise: industry-driven category skew, size-correlated spend, and assigned growth/decline engagement trends.
+This is a **simulated commercial card spend dataset**. No public dataset combines company-level commercial card spend across exactly these categories — that data is proprietary to issuers — so this was built as a structurally realistic two-table relational dataset (`companies` + `transactions`) with embedded, intentional business patterns rather than random noise: industry-driven category skew, size-correlated spend, and assigned growth/decline engagement trends.
 
 **Scale:** 160 companies, 42,726 transactions, $167.8M in total simulated spend across 24 months (2023-2024).
 

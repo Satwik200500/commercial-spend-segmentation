@@ -1,11 +1,4 @@
--- 03_risk_declining_accounts.sql
--- -----------------------------------------------------------------------
--- Purpose: Identify high-value accounts showing declining engagement --
--- these are retention/risk targets, the mirror image of the cross-sell
--- list. Compares first-quarter vs. last-quarter spend directly (rather
--- than relying on the simulation's hidden trend label) so the query is
--- genuinely data-driven, not just reading back a label we assigned.
--- -----------------------------------------------------------------------
+
 
 WITH first_quarter AS (
     SELECT Company_ID, SUM(Amount) AS q1_spend

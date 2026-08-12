@@ -1,22 +1,4 @@
--- 02_cross_sell_opportunities.sql
--- -----------------------------------------------------------------------
--- Purpose: Identify high-value companies whose spend is CONCENTRATED in
--- one dominant category -- these are the strongest cross-sell targets,
--- since they already trust the card for significant spend but haven't
--- meaningfully adopted it across their full spend profile.
---
--- NOTE ON METHODOLOGY: an earlier version of this query used
--- "COUNT(DISTINCT Category) <= 2" to define concentration, but testing
--- showed 159/160 companies touch all 4 categories at least once over 24
--- months of data -- category count alone doesn't capture concentration.
--- The corrected approach uses wallet share dominance instead: a company
--- is "concentrated" if its single largest category accounts for 65%+ of
--- total spend, regardless of how many categories it has touched.
---
--- Definition of "opportunity": company's dominant category >= 65% of
--- total spend, AND total spend is above the portfolio median (i.e. a
--- meaningful account worth the sales effort, not a small/inactive one).
--- -----------------------------------------------------------------------
+
 
 WITH company_category_spend AS (
     SELECT

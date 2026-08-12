@@ -1,11 +1,4 @@
--- 01_wallet_share_by_company.sql
--- -----------------------------------------------------------------------
--- Purpose: For each company, compute what % of their total commercial
--- card spend falls into each category (Travel, Meetings & Entertainment,
--- Office Supplies, Raw Materials). This is the foundation for cross-sell
--- analysis -- a company heavily concentrated in one category is a target
--- for expanding usage into others.
--- -----------------------------------------------------------------------
+
 
 WITH company_category_spend AS (
     SELECT

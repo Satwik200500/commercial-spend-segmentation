@@ -1,10 +1,4 @@
--- 04_industry_segment_benchmarking.sql
--- -----------------------------------------------------------------------
--- Purpose: Portfolio-level benchmarking view -- average spend, spend per
--- company, and category mix aggregated by Industry and Company_Size.
--- This is the kind of summary a leadership report would open with: not
--- individual accounts, but "how is each segment of the book performing."
--- -----------------------------------------------------------------------
+
 
 WITH company_totals AS (
     SELECT
